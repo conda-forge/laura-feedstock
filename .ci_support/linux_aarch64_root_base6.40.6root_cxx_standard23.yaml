@@ -1,3 +1,5 @@
+DOCKER_PLATFORM:
+- linux/aarch64
 c_compiler:
 - gcc
 c_compiler_version:
@@ -17,9 +19,9 @@ cxx_compiler_version:
 docker_image:
 - quay.io/condaforge/linux-anvil-aarch64:alma10
 root_base:
-- 6.36.14
+- 6.40.6
 root_cxx_standard:
-- '20'
+- '23'
 target_platform:
 - linux-aarch64
 zip_keys:
